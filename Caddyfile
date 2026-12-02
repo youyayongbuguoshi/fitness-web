@@ -1,0 +1,3 @@
+guweji.online, www.guweji.online {
+    reverse_proxy frontend:80
+}
